@@ -1,0 +1,19 @@
+# Ignore the massive dataset images and labels
+images/
+labels/
+*.zip
+*.tar.gz
+
+# Ignore trained model weights
+*.pt
+*.onnx
+*.weights
+runs/
+
+# Ignore Python cache and environment files
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.env
+Save and close the file.
+
